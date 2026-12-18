@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "PVP",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
-    "version": "",
+    "ip": "us.freegamehost.xyz",
+    "port": 26756,
+    "version": "1.21.4",
     "try-creative": false
   },
   "position": {
