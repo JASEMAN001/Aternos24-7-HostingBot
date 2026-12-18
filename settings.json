@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "us.freegamehost.xyz",
-    "port": 26756,
+    "ip": "pvpsmp.fgh.wtf",
+    "port": 22565,
     "version": "1.21.4",
     "try-creative": false
   },
